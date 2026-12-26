@@ -1,0 +1,50 @@
+# ==========================================
+# RUST / CARGO
+# ==========================================
+
+# All Cargo build directories (including nested projects)
+target/
+
+# Rust compiler and rustfmt backup files
+**/*.rs.bk
+
+# ==========================================
+# WINDOWS
+# ==========================================
+
+Thumbs.db
+Desktop.ini
+$RECYCLE.BIN/
+
+# Debug symbols
+*.pdb
+
+# ==========================================
+# VS CODE
+# ==========================================
+
+.vscode/*
+!.vscode/extensions.json
+!.vscode/settings.json
+!.vscode/tasks.json
+!.vscode/launch.json
+*.code-workspace
+
+# ==========================================
+# ENVIRONMENT AND SECRETS
+# ==========================================
+
+.env
+.env.*
+!.env.example
+
+# ==========================================
+# LOGS AND TEMPORARY FILES
+# ==========================================
+
+*.log
+*.tmp
+*.temp
+*.swp
+*.swo
+*~
